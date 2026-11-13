@@ -19,7 +19,7 @@ export default function Method() {
             <Li><b>FanGraphs.</b> Verificación cruzada de WAR, wRC+ y valor por componentes.</Li>
             <Li><b>MLB.com.</b> Perfiles de jugadores y encuestas de MVP y de Cy Young de septiembre de 2026 para contrastar el análisis.</Li>
           </ul>
-          <P className="small muted" style={{ marginTop: 8 }}>Los datos de 2026 corresponden al cierre de la temporada regular, el 27 de septiembre. Los premios oficiales de la BBWAA se anunciarán en noviembre. Este sitio es independiente y no tiene relación con MLB ni con ninguna de estas fuentes. Las fotos y los logos pertenecen a MLB y se enlazan con fines educativos.</P>
+          <P className="small muted" style={{ marginTop: 8 }}>Los datos de 2026 corresponden al cierre de la temporada regular, el 27 de septiembre. Los premios oficiales de la BBWAA se anunciaron el 11 y el 12 de noviembre y están en la sección Resultados. Este sitio es independiente y no tiene relación con MLB ni con ninguna de estas fuentes. Las fotos y los logos pertenecen a MLB y se enlazan con fines educativos.</P>
         </div>
       </Section>
 

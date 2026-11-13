@@ -427,7 +427,7 @@ def main():
     # metadatos de ligas y standings
     stand = load_standings(teams)
     payload = {
-        "season": 2026, "asOf": "2026-09-27", "status": "La temporada regular terminó el 27 de septiembre. La postemporada sigue en curso y los premios de la BBWAA se anunciarán en noviembre.",
+        "season": 2026, "asOf": "2026-09-27", "status": "La BBWAA ya anunció los premios (11 y 12 de noviembre). Estos son los datos al cierre de la temporada regular, el 27 de septiembre, con los que se armó el top 5 antes de la votación.",
         "leagues": result,
         "teams": {str(t["id"]): {"abbr": t["abbr"], "name": t["full"], "lg": t["lg"], **stand.get(t["id"], {})} for t in teams.values()},
     }

@@ -171,3 +171,67 @@ export interface HistoryData {
   pitcherWarLeaders: any[]
   summary: any
 }
+
+export interface ResultStat {
+  kind: 'hit' | 'pit'
+  avg?: string
+  obp?: string
+  slg?: string
+  hr?: number
+  rbi?: number
+  sb?: number
+  wrcPlus?: number
+  pos?: string
+  era?: string
+  ip?: number
+  so?: number
+  w?: number
+  l?: number
+  fwar: number
+  bwar: number
+}
+
+export interface ResultRow {
+  rank: number
+  id: number | null
+  name: string
+  team: string
+  teamId: number | null
+  places: number[]
+  points: number
+  pct: number
+  named: number
+  best: number | null
+  worst: number | null
+  radarRank: number | null
+  stat: ResultStat | null
+}
+
+export interface ResultBallot {
+  writer: string
+  outlet: string
+  chapter: string
+  picks: { raw: string; id: number | null; name: string }[]
+}
+
+export interface ResultLeague {
+  url: string
+  date: string
+  headline: string
+  maxPoints: number
+  places: number
+  winner: number
+  unanimous: boolean
+  rows: ResultRow[]
+  ballots: ResultBallot[]
+  radar: { top5Hit: number; exact: number; winnerRadarRank: number | null }
+  facts: string[]
+}
+
+export interface ResultsData {
+  year: number
+  source: string
+  facts: string[]
+  announced: Record<string, string>
+  awards: Record<'mvp' | 'cy', Record<'AL' | 'NL', ResultLeague>>
+}

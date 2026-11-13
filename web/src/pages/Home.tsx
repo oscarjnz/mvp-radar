@@ -14,6 +14,10 @@ export default function Home() {
   return (
     <div className="wrap">
       <header className="hero">
+        <div className="result-banner">
+          <span><b>Ya hay ganadores.</b> Alvarez, Crow-Armstrong, Schlittler y Misiorowski, los cuatro por unanimidad.</span>
+          <Link className="btn" style={{ background: 'var(--accent)', color: '#fff', borderColor: 'transparent' }} to="/resultados">Ver los resultados oficiales</Link>
+        </div>
         <AwardSwitch />
         <div className="eyebrow">Laboratorio de béisbol · Temporada 2026</div>
         <h1>¿Quién debería ser <span>{prize}</span>?</h1>

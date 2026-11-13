@@ -1,0 +1,2849 @@
+{
+ "year": 2026,
+ "source": "BBWAA (bbwaa.com)",
+ "awards": {
+  "mvp_AL": {
+   "award": "mvp",
+   "league": "AL",
+   "url": "https://bbwaa.com/26-al-mvp/",
+   "headline": "Astros’ Yordan Alvarez unanimously wins AL MVP",
+   "date": "November 12, 2026",
+   "maxPoints": 420,
+   "places": 10,
+   "votes": [
+    {
+     "name": "Yordan Alvarez",
+     "team": "Astros",
+     "places": [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 420
+    },
+    {
+     "name": "Junior Caminero",
+     "team": "Rays",
+     "places": [
+      0,
+      27,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 267
+    },
+    {
+     "name": "Bobby Witt Jr.",
+     "team": "Royals",
+     "places": [
+      0,
+      2,
+      11,
+      5,
+      3,
+      3,
+      1,
+      2,
+      1,
+      2
+     ],
+     "points": 188
+    },
+    {
+     "name": "Cam Schlittler",
+     "team": "Yankees",
+     "places": [
+      0,
+      1,
+      8,
+      8,
+      5,
+      1,
+      4,
+      0,
+      0,
+      1
+     ],
+     "points": 181
+    },
+    {
+     "name": "Pete Alonso",
+     "team": "Orioles",
+     "places": [
+      0,
+      0,
+      2,
+      7,
+      4,
+      5,
+      5,
+      1,
+      3,
+      1
+     ],
+     "points": 144
+    },
+    {
+     "name": "Miguel Vargas",
+     "team": "White Sox",
+     "places": [
+      0,
+      0,
+      4,
+      2,
+      2,
+      5,
+      4,
+      7,
+      4,
+      1
+     ],
+     "points": 129
+    },
+    {
+     "name": "Kevin McGonigle",
+     "team": "Tigers",
+     "places": [
+      0,
+      0,
+      0,
+      5,
+      5,
+      3,
+      4,
+      1,
+      2,
+      6
+     ],
+     "points": 109
+    },
+    {
+     "name": "Randy Arozarena",
+     "team": "Mariners",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      6,
+      5,
+      5,
+      4,
+      4
+     ],
+     "points": 95
+    },
+    {
+     "name": "Ben Rice",
+     "team": "Yankees",
+     "places": [
+      0,
+      0,
+      2,
+      0,
+      5,
+      3,
+      2,
+      5,
+      3,
+      2
+     ],
+     "points": 92
+    },
+    {
+     "name": "Willson Contreras",
+     "team": "Red Sox",
+     "places": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      3,
+      2,
+      3,
+      3,
+      2
+     ],
+     "points": 67
+    },
+    {
+     "name": "Dylan Cease",
+     "team": "Blue Jays",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "points": 20
+    },
+    {
+     "name": "Wilyer Abreu",
+     "team": "Red Sox",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      2,
+      0
+     ],
+     "points": 17
+    },
+    {
+     "name": "Parker Messick",
+     "team": "Guardians",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      1
+     ],
+     "points": 10
+    },
+    {
+     "name": "Dillon Dingler",
+     "team": "Tigers",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "points": 7
+    },
+    {
+     "name": "Steven Kwan",
+     "team": "Guardians",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     "points": 5
+    },
+    {
+     "name": "Munetaka Murakami",
+     "team": "White Sox",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 5
+    },
+    {
+     "name": "Ceddanne Rafaela",
+     "team": "Red Sox",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "points": 4
+    },
+    {
+     "name": "Ezequiel Durán",
+     "team": "Rangers",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "points": 3
+    },
+    {
+     "name": "Drew Rasmussen",
+     "team": "Rays",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "points": 3
+    },
+    {
+     "name": "Isaac Paredes",
+     "team": "Astros",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "points": 2
+    },
+    {
+     "name": "Cade Smith",
+     "team": "Guardians",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "points": 2
+    }
+   ],
+   "ballots": [
+    {
+     "writer": "Gabe Lacques",
+     "outlet": "USA Today",
+     "chapter": "BAL",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Vargas",
+      "Witt Jr.",
+      "Rice",
+      "Arozarena",
+      "McGonigle",
+      "Rafaela",
+      "Alonso",
+      "Schlittler"
+     ]
+    },
+    {
+     "writer": "Tim Kurkjian",
+     "outlet": "ESPN",
+     "chapter": "BAL",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Rice",
+      "Schlittler",
+      "Vargas",
+      "Witt Jr.",
+      "Abreu",
+      "Contreras",
+      "Alonso",
+      "McGonigle"
+     ]
+    },
+    {
+     "writer": "Tim Healey",
+     "outlet": "Boston Globe",
+     "chapter": "BOS",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "Alonso",
+      "Rice",
+      "Witt Jr.",
+      "Contreras",
+      "Vargas",
+      "Arozarena",
+      "McGonigle"
+     ]
+    },
+    {
+     "writer": "Sean McAdam",
+     "outlet": "MassLive.com",
+     "chapter": "BOS",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Contreras",
+      "Schlittler",
+      "Vargas",
+      "Alonso",
+      "Rice",
+      "Arozarena",
+      "McGonigle"
+     ]
+    },
+    {
+     "writer": "James Fegan",
+     "outlet": "Chicago Sun-Times",
+     "chapter": "CHI",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "McGonigle",
+      "Schlittler",
+      "Arozarena",
+      "Vargas",
+      "Messick",
+      "Cease",
+      "Alonso"
+     ]
+    },
+    {
+     "writer": "LaMond Pope",
+     "outlet": "Chicago Tribune",
+     "chapter": "CHI",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Schlittler",
+      "McGonigle",
+      "Contreras",
+      "Vargas",
+      "Rice",
+      "Alonso",
+      "Arozarena"
+     ]
+    },
+    {
+     "writer": "Paul Hoynes",
+     "outlet": "Cleveland.com/The Plain Dealer",
+     "chapter": "CLE",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Vargas",
+      "Alonso",
+      "Abreu",
+      "Murakami",
+      "Kwan",
+      "Rice",
+      "Witt Jr.",
+      "McGonigle"
+     ]
+    },
+    {
+     "writer": "Tim Stebbins",
+     "outlet": "MLB.com",
+     "chapter": "CLE",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Schlittler",
+      "Rice",
+      "McGonigle",
+      "Alonso",
+      "Arozarena",
+      "Contreras",
+      "Vargas"
+     ]
+    },
+    {
+     "writer": "Jason Beck",
+     "outlet": "MLB.com",
+     "chapter": "DET",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Vargas",
+      "Alonso",
+      "Arozarena",
+      "McGonigle",
+      "Schlittler",
+      "Witt Jr.",
+      "Contreras",
+      "Messick"
+     ]
+    },
+    {
+     "writer": "Cody Stavenhagen",
+     "outlet": "The Athletic",
+     "chapter": "DET",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "Witt Jr.",
+      "McGonigle",
+      "Vargas",
+      "Arozarena",
+      "Alonso",
+      "Abreu",
+      "Rice"
+     ]
+    },
+    {
+     "writer": "Kristie Rieken",
+     "outlet": "The Associated Press",
+     "chapter": "HOU",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "McGonigle",
+      "Schlittler",
+      "Alonso",
+      "Rice",
+      "Vargas",
+      "Cease",
+      "Arozarena"
+     ]
+    },
+    {
+     "writer": "MoiseKapenda Bower",
+     "outlet": "Field Level Media",
+     "chapter": "HOU",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "McGonigle",
+      "Witt Jr.",
+      "Vargas",
+      "Alonso",
+      "Arozarena",
+      "Rice",
+      "Contreras"
+     ]
+    },
+    {
+     "writer": "Vahe Gregorian",
+     "outlet": "The Kansas City Star",
+     "chapter": "KC",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Schlittler",
+      "Alonso",
+      "Rice",
+      "Contreras",
+      "Arozarena",
+      "Vargas",
+      "McGonigle"
+     ]
+    },
+    {
+     "writer": "Dave Skretta",
+     "outlet": "The Associated Press",
+     "chapter": "KC",
+     "picks": [
+      "Alvarez",
+      "Schlittler",
+      "Caminero",
+      "McGonigle",
+      "Witt Jr.",
+      "Arozarena",
+      "Cease",
+      "Vargas",
+      "Abreu",
+      "Paredes"
+     ]
+    },
+    {
+     "writer": "Sam Blum",
+     "outlet": "The Athletic",
+     "chapter": "LA",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Vargas",
+      "Witt Jr.",
+      "Schlittler",
+      "Alonso",
+      "McGonigle",
+      "Contreras",
+      "Messick",
+      "Durán"
+     ]
+    },
+    {
+     "writer": "Jeff Fletcher",
+     "outlet": "Orange County Register",
+     "chapter": "LA",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "Contreras",
+      "Alonso",
+      "Rice",
+      "Arozarena",
+      "Vargas",
+      "Messick",
+      "Witt Jr."
+     ]
+    },
+    {
+     "writer": "Bobby Nightengale",
+     "outlet": "Minnesota Star Tribune",
+     "chapter": "MIN",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "Vargas",
+      "Alonso",
+      "Contreras",
+      "Arozarena",
+      "Rice",
+      "McGonigle",
+      "Witt Jr."
+     ]
+    },
+    {
+     "writer": "Dan Hayes",
+     "outlet": "The Athletic",
+     "chapter": "MIN",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "Witt Jr.",
+      "Arozarena",
+      "Vargas",
+      "McGonigle",
+      "Contreras",
+      "Rice",
+      "Smith"
+     ]
+    },
+    {
+     "writer": "Bob Klapisch",
+     "outlet": "Star-Ledger/NJ.com",
+     "chapter": "NY",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "Alonso",
+      "Rice",
+      "Contreras",
+      "Witt Jr.",
+      "Vargas",
+      "Rasmussen",
+      "Arozarena"
+     ]
+    },
+    {
+     "writer": "David Lennon",
+     "outlet": "NY Newsday",
+     "chapter": "NY",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Alonso",
+      "Schlittler",
+      "Contreras",
+      "Rice",
+      "Vargas",
+      "Witt Jr.",
+      "Arozarena",
+      "Rasmussen"
+     ]
+    },
+    {
+     "writer": "Adam Jude",
+     "outlet": "The Seattle Times",
+     "chapter": "SEA",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "McGonigle",
+      "Dingler",
+      "Arozarena",
+      "Alonso",
+      "Rice",
+      "Vargas",
+      "Rafaela"
+     ]
+    },
+    {
+     "writer": "Daniel Kramer",
+     "outlet": "MLB.com",
+     "chapter": "SEA",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Alonso",
+      "Vargas",
+      "Rice",
+      "Witt Jr.",
+      "Schlittler",
+      "Arozarena",
+      "Contreras",
+      "McGonigle"
+     ]
+    },
+    {
+     "writer": "Eno Sarris",
+     "outlet": "The Athletic",
+     "chapter": "SF/ATH",
+     "picks": [
+      "Alvarez",
+      "Witt Jr.",
+      "Caminero",
+      "Schlittler",
+      "McGonigle",
+      "Alonso",
+      "Vargas",
+      "Arozarena",
+      "Messick",
+      "Cease"
+     ]
+    },
+    {
+     "writer": "Martín Gallegos",
+     "outlet": "MLB.com",
+     "chapter": "SF/ATH",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Schlittler",
+      "Vargas",
+      "Alonso",
+      "Arozarena",
+      "McGonigle",
+      "Cease",
+      "Dingler"
+     ]
+    },
+    {
+     "writer": "Marc Topkin",
+     "outlet": "Tampa Bay Times",
+     "chapter": "TB",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Alonso",
+      "Arozarena",
+      "Vargas",
+      "Schlittler",
+      "Abreu",
+      "McGonigle",
+      "Kwan"
+     ]
+    },
+    {
+     "writer": "Adam Berry",
+     "outlet": "MLB.com",
+     "chapter": "TB",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Schlittler",
+      "Witt Jr.",
+      "Alonso",
+      "Arozarena",
+      "McGonigle",
+      "Vargas",
+      "Rice",
+      "Contreras"
+     ]
+    },
+    {
+     "writer": "Kennedi Landry",
+     "outlet": "MLB.com",
+     "chapter": "TEX",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Schlittler",
+      "McGonigle",
+      "Arozarena",
+      "Alonso",
+      "Cease",
+      "Vargas",
+      "Paredes"
+     ]
+    },
+    {
+     "writer": "Evan Grant",
+     "outlet": "Dallas Morning News",
+     "chapter": "TEX",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Rice",
+      "Contreras",
+      "Witt Jr.",
+      "Alonso",
+      "Schlittler",
+      "Vargas",
+      "Durán",
+      "Arozarena"
+     ]
+    },
+    {
+     "writer": "Mike Wilner",
+     "outlet": "Toronto Star",
+     "chapter": "TOR",
+     "picks": [
+      "Alvarez",
+      "Caminero",
+      "Witt Jr.",
+      "Alonso",
+      "McGonigle",
+      "Schlittler",
+      "Rice",
+      "Cease",
+      "Arozarena",
+      "Smith"
+     ]
+    },
+    {
+     "writer": "Mitch Bannon",
+     "outlet": "The Athletic",
+     "chapter": "TOR",
+     "picks": [
+      "Alvarez",
+      "Witt Jr.",
+      "Caminero",
+      "Alonso",
+      "Schlittler",
+      "McGonigle",
+      "Arozarena",
+      "Cease",
+      "Vargas",
+      "Rice"
+     ]
+    }
+   ],
+   "notes": [
+    "Houston Astros’ slugger Yordan Alvarez took all 30 first-place votes to win the American League MVP Award.",
+    "Alvarez is the second MVP for the Astros in the American League and the third overall. Jose Altuve was the AL winner in 2017. Houston’s other MVP was Jeff Bagwell in the National League in 1994. The Astros moved from the NL Central to the AL West in 2013.",
+    "This election marks the 14th time the AL winner was a unanimous choice. Shohei Ohtani, the  only player to be unanimous more than once (four times, twice in the AL with the Angels and twice in the NL with the Dodgers) tops the list that also includes Aaron Judge (2024), Mike Trout (2014), Ken Griffey Jr. (1997), Frank Thomas (1993), Jose Canseco (1988), Reggie Jackson (1973), Denny McLain (1968), Frank Robinson (1966), Mickey Mantle (1956), Al Rosen (1953) and Hank Greenberg (1935). There have been 10 unanimous MVPs in the NL.",
+    "Alvarez is only the second designated hitter honored. Ohtani was primarily a DH in all four of his winning seasons.",
+    "Runner-up Junior Caminero has the highest finish in balloting by a player with the Rays, who have not had an MVP in their 29 seasons. The highest previous showing for Tampa Bay candidates was sixth place by Evan Longoria in 2010 and 2013 and Yandy Diaz in 2023.",
+    "Alvarez, Caminero and third-place Bobby Witt Jr. were the only players named on every ballot.",
+    "Ballots, submitted before the postseason, were cast by two writers in each league city. They are tabulated on a system that rewards 14 points for first place, nine for second, eight for third on down to one for 10th.2026 AL MVP\n\n\n\n\n\t  1st2nd3rd4th5th6th7th8th9th10thPoints\n\n\n\n\n\tYordan Alvarez, Astros30420\n\n\n\tJunior Caminero, Rays273267\n\n\n\tBobby Witt Jr., Royals2115331212188\n\n\n\tCam Schlittler, Yankees1885141181\n\n\n\tPete Alonso, Orioles27455131144\n\n\n\tMiguel Vargas, White Sox42254741129\n\n\n\tKevin McGonigle, Tigers5534126109\n\n\n\tRandy Arozarena, Mariners36554495\n\n\n\tBen Rice, Yankees253253292\n\n\n\tWillson Contreras, Red Sox313233267\n\n\n\tDylan Cease, Blue Jays133120\n\n\n\tWilyer Abreu, Red Sox111217\n\n\n\tParker Messick, Guardians13110\n\n\n\tDillon Dingler, Tigers117\n\n\n\tSteven Kwan, Guardians115\n\n\n\tMunetaka Murakami, White Sox15\n\n\n\tCeddanne Rafaela, Red Sox114\n\n\n\tEzequiel Durán, Rangers113\n\n\n\tDrew Rasmussen, Rays113\n\n\n\tIsaac Paredes, Astros22\n\n\n\tCade Smith, Guardians22",
+    "View individual ballots on a separate page."
+   ]
+  },
+  "mvp_NL": {
+   "award": "mvp",
+   "league": "NL",
+   "url": "https://bbwaa.com/26-nl-mvp/",
+   "headline": "Cubs’ Pete Crow-Armstrong unanimously wins NL MVP",
+   "date": "November 12, 2026",
+   "maxPoints": 420,
+   "places": 10,
+   "votes": [
+    {
+     "name": "Pete Crow-Armstrong",
+     "team": "Cubs",
+     "places": [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 420
+    },
+    {
+     "name": "Shohei Ohtani",
+     "team": "Dodgers",
+     "places": [
+      0,
+      26,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 264
+    },
+    {
+     "name": "Brice Turang",
+     "team": "Brewers",
+     "places": [
+      0,
+      1,
+      5,
+      9,
+      9,
+      2,
+      2,
+      2,
+      0,
+      0
+     ],
+     "points": 190
+    },
+    {
+     "name": "Elly De La Cruz",
+     "team": "Reds",
+     "places": [
+      0,
+      0,
+      10,
+      3,
+      6,
+      3,
+      5,
+      0,
+      0,
+      1
+     ],
+     "points": 173
+    },
+    {
+     "name": "Jacob Misiorowski",
+     "team": "Brewers",
+     "places": [
+      0,
+      2,
+      7,
+      5,
+      1,
+      6,
+      2,
+      1,
+      0,
+      2
+     ],
+     "points": 158
+    },
+    {
+     "name": "Gabriel Moreno",
+     "team": "Diamondbacks",
+     "places": [
+      0,
+      0,
+      3,
+      6,
+      3,
+      6,
+      3,
+      0,
+      2,
+      2
+     ],
+     "points": 132
+    },
+    {
+     "name": "Fernando Tatis Jr.",
+     "team": "Padres",
+     "places": [
+      0,
+      0,
+      2,
+      3,
+      5,
+      3,
+      4,
+      6,
+      1,
+      3
+     ],
+     "points": 121
+    },
+    {
+     "name": "Cristopher Sánchez",
+     "team": "Phillies",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      6,
+      3,
+      4,
+      0
+     ],
+     "points": 68
+    },
+    {
+     "name": "Alex Bregman",
+     "team": "Cubs",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      8,
+      7,
+      1
+     ],
+     "points": 63
+    },
+    {
+     "name": "Matt Olson",
+     "team": "Braves",
+     "places": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1
+     ],
+     "points": 40
+    },
+    {
+     "name": "Kyle Schwarber",
+     "team": "Phillies",
+     "places": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      3,
+      3
+     ],
+     "points": 31
+    },
+    {
+     "name": "Chris Sale",
+     "team": "Braves",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      1,
+      2
+     ],
+     "points": 22
+    },
+    {
+     "name": "Otto Lopez",
+     "team": "Marlins",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      6
+     ],
+     "points": 17
+    },
+    {
+     "name": "CJ Abrams",
+     "team": "Nationals",
+     "places": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "points": 12
+    },
+    {
+     "name": "Bryce Harper",
+     "team": "Phillies",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "points": 12
+    },
+    {
+     "name": "James Wood",
+     "team": "Nationals",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2
+     ],
+     "points": 9
+    },
+    {
+     "name": "Brandon Lowe",
+     "team": "Pirates",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2
+     ],
+     "points": 6
+    },
+    {
+     "name": "Ozzie Albies",
+     "team": "Braves",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 5
+    },
+    {
+     "name": "Michael Harris II",
+     "team": "Braves",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "points": 5
+    },
+    {
+     "name": "Andy Pages",
+     "team": "Dodgers",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 5
+    },
+    {
+     "name": "Jordan Walker",
+     "team": "Cardinals",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 5
+    },
+    {
+     "name": "Sal Stewart",
+     "team": "Reds",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "points": 4
+    },
+    {
+     "name": "Jake Bauers",
+     "team": "Brewers",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "points": 2
+    },
+    {
+     "name": "Alec Burleson",
+     "team": "Cardinals",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "points": 2
+    },
+    {
+     "name": "Jackson Chourio",
+     "team": "Brewers",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "points": 2
+    },
+    {
+     "name": "Ty France",
+     "team": "Padres",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "points": 1
+    },
+    {
+     "name": "Hunter Goodman",
+     "team": "Rockies",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "points": 1
+    }
+   ],
+   "ballots": [
+    {
+     "writer": "Gabriel Burns",
+     "outlet": "AJC",
+     "chapter": "ATL",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Misiorowski",
+      "Turang",
+      "Tatis Jr.",
+      "Sale",
+      "De La Cruz",
+      "Olson",
+      "Moreno",
+      "Schwarber"
+     ]
+    },
+    {
+     "writer": "Charles Odum",
+     "outlet": "The Associated Press",
+     "chapter": "ATL",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Turang",
+      "Abrams",
+      "De La Cruz",
+      "Walker",
+      "Stewart",
+      "Sánchez",
+      "Olson",
+      "Wood"
+     ]
+    },
+    {
+     "writer": "David Brandt",
+     "outlet": "The Associated Press",
+     "chapter": "AZ",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Misiorowski",
+      "Turang",
+      "Olson",
+      "Sánchez",
+      "De La Cruz",
+      "Tatis Jr.",
+      "Moreno",
+      "Schwarber"
+     ]
+    },
+    {
+     "writer": "Robert Nightengale",
+     "outlet": "USA TODAY",
+     "chapter": "AZ",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Misiorowski",
+      "Olson",
+      "Turang",
+      "Moreno",
+      "Schwarber",
+      "Tatis Jr.",
+      "Bregman",
+      "Harper"
+     ]
+    },
+    {
+     "writer": "Jordan Bastian",
+     "outlet": "MLB.com",
+     "chapter": "CHI",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Misiorowski",
+      "Tatis Jr.",
+      "Bregman",
+      "Turang",
+      "Sánchez",
+      "Sale",
+      "Schwarber"
+     ]
+    },
+    {
+     "writer": "Sahadev Sharma",
+     "outlet": "The Athletic",
+     "chapter": "CHI",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Misiorowski",
+      "Tatis Jr.",
+      "Turang",
+      "Moreno",
+      "Bregman",
+      "Sánchez",
+      "Lopez"
+     ]
+    },
+    {
+     "writer": "Gordon Wittenmyer",
+     "outlet": "Cincinnati Enquirer",
+     "chapter": "CIN",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Tatis Jr.",
+      "Turang",
+      "De La Cruz",
+      "Moreno",
+      "Bregman",
+      "Harris II",
+      "Abrams",
+      "Misiorowski"
+     ]
+    },
+    {
+     "writer": "C Trent Rosecrans",
+     "outlet": "The Athletic",
+     "chapter": "CIN",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Turang",
+      "De La Cruz",
+      "Moreno",
+      "Misiorowski",
+      "Tatis Jr.",
+      "Bregman",
+      "Sánchez",
+      "Wood"
+     ]
+    },
+    {
+     "writer": "Thomas Harding",
+     "outlet": "MLB.com",
+     "chapter": "COL",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Misiorowski",
+      "De La Cruz",
+      "Bregman",
+      "Tatis Jr.",
+      "Sánchez",
+      "Turang",
+      "Schwarber",
+      "Goodman"
+     ]
+    },
+    {
+     "writer": "Kevin Henry",
+     "outlet": "Denver Gazette",
+     "chapter": "COL",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Misiorowski",
+      "Turang",
+      "Bregman",
+      "Sánchez",
+      "Tatis Jr.",
+      "Schwarber",
+      "Moreno"
+     ]
+    },
+    {
+     "writer": "Sonja Chen",
+     "outlet": "MLB.com",
+     "chapter": "LA",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Turang",
+      "Moreno",
+      "Tatis Jr.",
+      "Misiorowski",
+      "De La Cruz",
+      "Bregman",
+      "Sánchez",
+      "Lopez"
+     ]
+    },
+    {
+     "writer": "Fabian Ardaya",
+     "outlet": "The Athletic",
+     "chapter": "LA",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Turang",
+      "Tatis Jr.",
+      "De La Cruz",
+      "Moreno",
+      "Misiorowski",
+      "Bregman",
+      "Sánchez",
+      "Olson"
+     ]
+    },
+    {
+     "writer": "Daniel Alvarez-Montes",
+     "outlet": "El Extrabase",
+     "chapter": "MIA",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Moreno",
+      "Turang",
+      "Misiorowski",
+      "Tatis Jr.",
+      "Sánchez",
+      "Olson",
+      "Lopez"
+     ]
+    },
+    {
+     "writer": "Christina De Nicola",
+     "outlet": "MLB.com",
+     "chapter": "MIA",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Moreno",
+      "Turang",
+      "De La Cruz",
+      "Tatis Jr.",
+      "Lowe",
+      "Bregman",
+      "Olson",
+      "Lopez"
+     ]
+    },
+    {
+     "writer": "Adam McCalvy",
+     "outlet": "MLB.com",
+     "chapter": "MIL",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Misiorowski",
+      "Turang",
+      "Moreno",
+      "Tatis Jr.",
+      "Bregman",
+      "Wood",
+      "Bauers"
+     ]
+    },
+    {
+     "writer": "Curt Hogg",
+     "outlet": "Milwaukee Journal Sentinel",
+     "chapter": "MIL",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Turang",
+      "Tatis Jr.",
+      "Moreno",
+      "Misiorowski",
+      "Lopez",
+      "Bregman",
+      "Bauers"
+     ]
+    },
+    {
+     "writer": "Tim Britton",
+     "outlet": "The Athletic",
+     "chapter": "NY",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Moreno",
+      "Turang",
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Lopez",
+      "Tatis Jr."
+     ]
+    },
+    {
+     "writer": "Tom Verducci",
+     "outlet": "SI.com",
+     "chapter": "NY",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Misiorowski",
+      "Moreno",
+      "Turang",
+      "Tatis Jr.",
+      "Olson",
+      "Schwarber",
+      "Bregman",
+      "De La Cruz"
+     ]
+    },
+    {
+     "writer": "Lochlahn March",
+     "outlet": "Philadelphia Inquirer",
+     "chapter": "PHI",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Misiorowski",
+      "De La Cruz",
+      "Sánchez",
+      "Turang",
+      "Moreno",
+      "Tatis Jr.",
+      "Harper",
+      "Bregman"
+     ]
+    },
+    {
+     "writer": "Todd Zolecki",
+     "outlet": "MLB.com",
+     "chapter": "PHI",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Turang",
+      "Tatis Jr.",
+      "Harper",
+      "Olson",
+      "De La Cruz",
+      "Bregman",
+      "Chourio",
+      "Moreno"
+     ]
+    },
+    {
+     "writer": "Noah Hiles",
+     "outlet": "Pittsburgh Post-Gazette",
+     "chapter": "PIT",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Misiorowski",
+      "Turang",
+      "Sánchez",
+      "De La Cruz",
+      "Sale",
+      "Bregman",
+      "Tatis Jr.",
+      "Lowe"
+     ]
+    },
+    {
+     "writer": "Rick Cerrone",
+     "outlet": "Baseball Digest",
+     "chapter": "PIT",
+     "picks": [
+      "PCA",
+      "Schwarber",
+      "Olson",
+      "Ohtani",
+      "Turang",
+      "Albies",
+      "Lopez",
+      "Abrams",
+      "Burleson",
+      "Lowe"
+     ]
+    },
+    {
+     "writer": "AJ Cassavell",
+     "outlet": "MLB.com",
+     "chapter": "SD",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Misiorowski",
+      "Turang",
+      "Moreno",
+      "Tatis Jr.",
+      "Sale",
+      "Bregman",
+      "Lopez"
+     ]
+    },
+    {
+     "writer": "Kevin Acee",
+     "outlet": "San Diego Union-Tribune",
+     "chapter": "SD",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Moreno",
+      "Tatis Jr.",
+      "De La Cruz",
+      "Misiorowski",
+      "Bregman",
+      "Turang",
+      "Harris II",
+      "France"
+     ]
+    },
+    {
+     "writer": "Alex Pavlovic",
+     "outlet": "NBC Sports Bay Area",
+     "chapter": "SF",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "Tatis Jr.",
+      "Turang",
+      "Moreno",
+      "De La Cruz",
+      "Sánchez",
+      "Misiorowski",
+      "Bregman",
+      "Lopez"
+     ]
+    },
+    {
+     "writer": "Susan Slusser",
+     "outlet": "San Francisco Chronicle",
+     "chapter": "SF",
+     "picks": [
+      "PCA",
+      "Turang",
+      "Moreno",
+      "Ohtani",
+      "Schwarber",
+      "Andy Pages",
+      "De La Cruz",
+      "Harper",
+      "Lopez",
+      "Misiorowski"
+     ]
+    },
+    {
+     "writer": "Benjamin Hochman",
+     "outlet": "St. Louis Post-Dispatch",
+     "chapter": "STL",
+     "picks": [
+      "PCA",
+      "Misiorowski",
+      "Ohtani",
+      "Moreno",
+      "De La Cruz",
+      "Sánchez",
+      "Turang",
+      "Sale",
+      "Wood",
+      "Tatis Jr."
+     ]
+    },
+    {
+     "writer": "Derrick Goold",
+     "outlet": "St. Louis Post-Dispatch",
+     "chapter": "STL",
+     "picks": [
+      "PCA",
+      "Misiorowski",
+      "Ohtani",
+      "Moreno",
+      "Turang",
+      "De La Cruz",
+      "Sánchez",
+      "Tatis Jr.",
+      "Bregman",
+      "Sale"
+     ]
+    },
+    {
+     "writer": "Mark Zuckerman",
+     "outlet": "NatsJournal.com",
+     "chapter": "WAS",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Turang",
+      "Misiorowski",
+      "Sánchez",
+      "Moreno",
+      "Tatis Jr.",
+      "Bregman",
+      "Sale"
+     ]
+    },
+    {
+     "writer": "Chelsea Janes",
+     "outlet": "SNY",
+     "chapter": "WAS",
+     "picks": [
+      "PCA",
+      "Ohtani",
+      "De La Cruz",
+      "Turang",
+      "Moreno",
+      "Misiorowski",
+      "Sánchez",
+      "Wood",
+      "Schwarber",
+      "Tatis Jr."
+     ]
+    }
+   ],
+   "notes": [
+    "Chicago Cubs center fielder Pete Crow-Armstrong unanimously won the National League MVP Award.",
+    "Crow-Armstrong’s election marks the fourth consecutive season that the National League winner is a unanimous selection. Crow-Armstrong follows Shohei Ohtani with the Dodgers in 2025 and 2024 and Ronald Acuna Jr. with the Braves in 2023. Prior to 2023, there had never been back-to-back unanimous winners in the NL. In the American League, the only back-to-back unanimous winners were Ohtani with the Angels in 2023 and Aaron Judge with the Yankees in 2024.",
+    "This is only the third time that the MVP winners in both leagues were unanimous in the same year. It first happened in 2023 with Ohtani and Acuna and again in 2024 with Judge and Ohtani. Since the Cy Young Award was inaugurated in 1956, this is the first time that both MVP winners and both Cy Young Award winners were elected unanimously in the same season.",
+    "It is the 11th time in the NL and 25th time overall in MVP voting that the winner was unanimous. In addition to Ohtani twice and Acuna, other unanimous winners in the NL were Bryce Harper (2015), Albert Pujols (2009), Barry Bonds (2002), Ken Caminiti (1996), Jeff Bagwell (1994), Mike Schmidt (1980) and Orlando Cepeda (1967). Ther have been 14 unanimous winners inm the AL, including Yordan Alvarez this year.",
+    "Crow-Armstrong is the first Cubs player to be elected unanimously. He is the ninth Cubs player honored overall and the first in 10 years. Ernie Banks was a two-time winner, in 1958 and ’59. The others were Gabby Hartnett in 1935, Phil Cavarretta in 1945, Hank Sauer in 1952, Ryne Sandberg in 1984, Andre Dawson in 1987, Sammy Sosa in 1998 and Kris Bryant in 2016.",
+    "This is the seventh time a center fielder has won the MVP Award in the NL. Willie Mays in 1954 and ’65 and Dale Murphy in 1982 and ‘83 each won twice. The other NL center fielders to win were Willie McGee in 1985 and Andrew McCutchen in 2013. A center fielder has won in the AL 15 times. Joe DiMaggio, Mickey Mantle and Trout won three times apiece, DiMaggio in 1939, ’41 and ’47; Mantle in 1956, ’57 and ’62; and Trout in 2014, ‘16 and ‘19.. Judge was primarily a center fielder in two of his three winning seasons, 2022 and ‘24. Other center fielders to win in the AL were Fred Lynn in 1975, Robin Yount in 1989, Ken Griffey Jr. in 1997 and Josh Hamilton in 2010. Yount also won in 1982 as a shortstop.",
+    "Ohtani has finished first or second in his past six MVP elections, which breaks the record he had shared previously with Bonds and Trout. Ohtani won the AL award in 2021 and ‘23 and the NL trophy in 2024 and ‘25. His other runner-up finish was in 2022 in the AL. Bonds was NL MVP from 2001-04 after having finished second to Giants teammate Jeff Kent in 2000. Trout won the AL award in 2014 and ‘16 and was the runner-up in 2012, ’13 and ’15. Stan Musial also finished 1-2 in four straight NL elections from 1948-51.",
+    "Crow-Armstrong, Ohtani and Brice Turang were named on every ballot.",
+    "Ballots, submitted before the start of the postseason, were cast by two writers in each league city. They are tabulated on a system that rewards 14 points for first place, nine for second, eight for third on down to one for 10th.2026 NL MVP\n\n\n\n\n\t   1st2nd3rd4th5th6th7th8th9th10thPoints\n\n\n\n\n\tPete Crow-Armstrong, Cubs30420\n\n\n\tShohei Ohtani, Dodgers2622264\n\n\n\tBrice Turang, Brewers1599222190\n\n\n\tElly De La Cruz, Reds1036351173\n\n\n\tJacob Misiorowski, Brewers27516212158\n\n\n\tGabriel Moreno, Diamondbacks3636322132\n\n\n\tFernando Tatis Jr., Padres23534613121\n\n\n\tCristopher Sánchez, Phillies2363468\n\n\n\tAlex Bregman, Cubs12287163\n\n\n\tMatt Olson, Braves1111113140\n\n\n\tKyle Schwarber, Phillies11113331\n\n\n\tChris Sale, Braves1131222\n\n\n\tOtto Lopez, Marlins112617\n\n\n\tCJ Abrams, Nationals11112\n\n\n\tBryce Harper, Phillies111112\n\n\n\tJames Wood, Nationals1229\n\n\n\tBrandon Lowe, Pirates126\n\n\n\tOzzie Albies, Braves15\n\n\n\tMichael Harris II, Braves115\n\n\n\tAndy Pages, Dodgers15\n\n\n\tJordan Walker, Cardinals15\n\n\n\tSal Stewart, Reds14\n\n\n\tJake Bauers, Brewers22\n\n\n\tAlec Burleson, Cardinals12\n\n\n\tJackson Chourio, Brewers12\n\n\n\tTy France, Padres11\n\n\n\tHunter Goodman, Rockies11",
+    "View individual ballots on separate page."
+   ]
+  },
+  "cy_AL": {
+   "award": "cy",
+   "league": "AL",
+   "url": "https://bbwaa.com/26-al-cy/",
+   "headline": "Yankees’ Cam Schlittler wins AL Cy Young unanimously",
+   "date": "November 11, 2026",
+   "maxPoints": 210,
+   "places": 5,
+   "votes": [
+    {
+     "name": "Cam Schlittler",
+     "team": "Yankees",
+     "places": [
+      30,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 210
+    },
+    {
+     "name": "Dylan Cease",
+     "team": "Blue Jays",
+     "places": [
+      0,
+      22,
+      6,
+      2,
+      0
+     ],
+     "points": 110
+    },
+    {
+     "name": "Parker Messick",
+     "team": "Guardians",
+     "places": [
+      0,
+      7,
+      12,
+      9,
+      2
+     ],
+     "points": 84
+    },
+    {
+     "name": "Drew Rasmussen",
+     "team": "Rays",
+     "places": [
+      0,
+      1,
+      12,
+      15,
+      2
+     ],
+     "points": 72
+    },
+    {
+     "name": "Sonny Gray",
+     "team": "Red Sox",
+     "places": [
+      0,
+      0,
+      0,
+      3,
+      15
+     ],
+     "points": 21
+    },
+    {
+     "name": "Reid Detmers",
+     "team": "Angels",
+     "places": [
+      0,
+      0,
+      0,
+      1,
+      7
+     ],
+     "points": 9
+    },
+    {
+     "name": "Cade Smith",
+     "team": "Guardians",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "points": 2
+    },
+    {
+     "name": "Bryan Baker",
+     "team": "Rays",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "points": 1
+    },
+    {
+     "name": "Michael Wacha",
+     "team": "Royals",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "points": 1
+    }
+   ],
+   "ballots": [
+    {
+     "writer": "Brittany Ghiroli",
+     "outlet": "The Athletic",
+     "chapter": "BAL",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Detmers",
+      "Rasmussen"
+     ]
+    },
+    {
+     "writer": "Ken Rosenthal",
+     "outlet": "The Athletic",
+     "chapter": "BAL",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Peter Abraham",
+     "outlet": "Boston Globe",
+     "chapter": "BOS",
+     "picks": [
+      "Schlittler",
+      "Messick",
+      "Cease",
+      "Gray",
+      "Rasmussen"
+     ]
+    },
+    {
+     "writer": "Christopher Smith",
+     "outlet": "MassLive.com",
+     "chapter": "BOS",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Jesse Rogers",
+     "outlet": "ESPN",
+     "chapter": "CHI",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Baker"
+     ]
+    },
+    {
+     "writer": "Scott Merkin",
+     "outlet": "MLB.com",
+     "chapter": "CHI",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Smith"
+     ]
+    },
+    {
+     "writer": "Joe Noga",
+     "outlet": "Cleveland.com",
+     "chapter": "CLE",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Zack Meisel",
+     "outlet": "The Athletic",
+     "chapter": "CLE",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Evan Woodbery",
+     "outlet": "MLive",
+     "chapter": "DET",
+     "picks": [
+      "Schlittler",
+      "Messick",
+      "Rasmussen",
+      "Cease",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Jon Paul Morosi",
+     "outlet": "MLB.com",
+     "chapter": "DET",
+     "picks": [
+      "Schlittler",
+      "Messick",
+      "Cease",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Chandler Rome",
+     "outlet": "The Athletic",
+     "chapter": "HOU",
+     "picks": [
+      "Schlittler",
+      "Messick",
+      "Rasmussen",
+      "Cease",
+      "Detmers"
+     ]
+    },
+    {
+     "writer": "Brian McTaggart",
+     "outlet": "MLB.com",
+     "chapter": "HOU",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Gray",
+      "Messick"
+     ]
+    },
+    {
+     "writer": "Jaylon Thompson",
+     "outlet": "Kansas City Star",
+     "chapter": "KC",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Wacha"
+     ]
+    },
+    {
+     "writer": "David Brown",
+     "outlet": "Field Level Media",
+     "chapter": "KC",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Detmers"
+     ]
+    },
+    {
+     "writer": "Greg Beacham",
+     "outlet": "Associated Press",
+     "chapter": "LA",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Detmers"
+     ]
+    },
+    {
+     "writer": "Rhett Bollinger",
+     "outlet": "MLB.com",
+     "chapter": "LA",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Detmers"
+     ]
+    },
+    {
+     "writer": "Betsy Helfand",
+     "outlet": "St. Paul Pioneer Press",
+     "chapter": "MIN",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Matthew Leach",
+     "outlet": "MLB.com",
+     "chapter": "MIN",
+     "picks": [
+      "Schlittler",
+      "Messick",
+      "Cease",
+      "Rasmussen",
+      "Detmers"
+     ]
+    },
+    {
+     "writer": "Jon Heyman",
+     "outlet": "NY Post",
+     "chapter": "NY",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Erik Boland",
+     "outlet": "NY Newsday",
+     "chapter": "NY",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Ryan Divish",
+     "outlet": "Seattle Times",
+     "chapter": "SEA",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Gray",
+      "Messick"
+     ]
+    },
+    {
+     "writer": "Tim Booth",
+     "outlet": "The Seattle Times",
+     "chapter": "SEA",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Manolo Hernández-Douen",
+     "outlet": "Beisbolporgotas",
+     "chapter": "SF/ATH",
+     "picks": [
+      "Schlittler",
+      "Rasmussen",
+      "Cease",
+      "Messick",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Melissa Lockard",
+     "outlet": "The Athletic",
+     "chapter": "SF/ATH",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "John Romano",
+     "outlet": "Tampa Bay Times",
+     "chapter": "TB",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Enrique Rojas",
+     "outlet": "ESPN Deportes",
+     "chapter": "TB",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Rasmussen",
+      "Messick",
+      "Smith"
+     ]
+    },
+    {
+     "writer": "Shawn McFarland",
+     "outlet": "The Dallas Morning News",
+     "chapter": "TEX",
+     "picks": [
+      "Schlittler",
+      "Messick",
+      "Cease",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Jeff Wilson",
+     "outlet": "DLLS",
+     "chapter": "TEX",
+     "picks": [
+      "Schlittler",
+      "Messick",
+      "Cease",
+      "Rasmussen",
+      "Gray"
+     ]
+    },
+    {
+     "writer": "Keegan Matheson",
+     "outlet": "MLB.com",
+     "chapter": "TOR",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Detmers"
+     ]
+    },
+    {
+     "writer": "Arden Zwelling",
+     "outlet": "Sportsnet.ca",
+     "chapter": "TOR",
+     "picks": [
+      "Schlittler",
+      "Cease",
+      "Messick",
+      "Rasmussen",
+      "Detmers"
+     ]
+    }
+   ],
+   "notes": [
+    "New York Yankees’ right-hander Cam Schlittler was unanimously selected as the American League Cy Young winner.",
+    "This election marks the 14th time that an American League pitcher has been a unanimous choice for the award and the third time for the Yankees. Cam Schlittler joins Gerrit Cole (2023) and Ron Guidry (1978) as unanimous winners in the Bronx. The AL list includes four two-time unanimous winners: Justin Verlander (2011 and 2022), Johan Santana (2004 and 2006), Pedro Martimez (1999 and 2000) and Roger Clemens (1986 and 1998), along with Tarik Skubal (2024), Shane Bieber (2020) and Denny McLain (1968). There have been 16 unanimous Cy Young Award winners in the National League.",
+    "Schlittler’s victory was the seventh by a Yankees pitcher. In addition to Cole and Guidry, other Yankees winners were Bob Turley (1958), Whitey Ford (1961), Sparky Lyle (1977) and Clemens (2001).",
+    "It marked the second runner-up finish for Dylan Cease, who also placed second in 2022 with the White Sox.",
+    "Schlittler, Cease, Parker Messick and Drew Rasmussen were named on every ballot.",
+    "Ballots were submitted prior to postseason play. They are tabulated on a system that awards seven points for first place, four points for second place, three points for third place, two votes for fourth place and one point for fifth place.",
+    "2026 AL Cy Young Award\n\n\n\n\n\t    1st2nd3rd4th5thPoints\n\n\n\n\n\tCam Schlittler, Yankees30210\n\n\n\tDylan Cease, Blue Jays2262110\n\n\n\tParker Messick, Guardians7129284\n\n\n\tDrew Rasmussen, Rays11215272\n\n\n\tSonny Gray, Red Sox31521\n\n\n\tReid Detmers, Angels179\n\n\n\tCade Smith, Guardians22\n\n\n\tBryan Baker, Rays11\n\n\n\tMichael Wacha, Royals11",
+    "Below is a breakdown of the 30 individual ballots, submitted by two writers representing each city in the American League. For more information on the voting, see our Voting FAQ.\n\n\n\n\tNameAffiliationChapter1st2nd3rd4th5th\n\n\n\n\n\tBrittany GhiroliThe AthleticBALSchlittlerCeaseMessickDetmersRasmussen\n\n\n\tKen RosenthalThe AthleticBALSchlittlerCeaseMessickRasmussenGray\n\n\n\tPeter AbrahamBoston GlobeBOSSchlittlerMessickCeaseGrayRasmussen\n\n\n\tChristopher SmithMassLive.comBOSSchlittlerCeaseMessickRasmussenGray\n\n\n\tJesse RogersESPNCHISchlittlerCeaseRasmussenMessickBaker\n\n\n\tScott MerkinMLB.comCHISchlittlerCeaseMessickRasmussenSmith\n\n\n\tJoe NogaCleveland.comCLESchlittlerCeaseMessickRasmussenGray\n\n\n\tZack MeiselThe AthleticCLESchlittlerCeaseMessickRasmussenGray\n\n\n\tEvan WoodberyMLiveDETSchlittlerMessickRasmussenCeaseGray\n\n\n\tJon Paul MorosiMLB.comDETSchlittlerMessickCeaseRasmussenGray\n\n\n\tChandler RomeThe AthleticHOUSchlittlerMessickRasmussenCeaseDetmers\n\n\n\tBrian McTaggartMLB.comHOUSchlittlerCeaseRasmussenGrayMessick\n\n\n\tJaylon ThompsonKansas City StarKCSchlittlerCeaseMessickRasmussenWacha\n\n\n\tDavid BrownField Level MediaKCSchlittlerCeaseRasmussenMessickDetmers\n\n\n\tGreg BeachamAssociated PressLASchlittlerCeaseRasmussenMessickDetmers\n\n\n\tRhett BollingerMLB.comLASchlittlerCeaseMessickRasmussenDetmers\n\n\n\tBetsy HelfandSt. Paul Pioneer PressMINSchlittlerCeaseRasmussenMessickGray\n\n\n\tMatthew LeachMLB.comMINSchlittlerMessickCeaseRasmussenDetmers\n\n\n\tJon HeymanNY PostNYSchlittlerCeaseMessickRasmussenGray\n\n\n\tErik BolandNY NewsdayNYSchlittlerCeaseRasmussenMessickGray\n\n\n\tRyan DivishSeattle TimesSEASchlittlerCeaseRasmussenGrayMessick\n\n\n\tTim BoothThe Seattle TimesSEASchlittlerCeaseRasmussenMessickGray\n\n\n\tManolo Hernández-DouenBeisbolporgotasSF/ATHSchlittlerRasmussenCeaseMessickGray\n\n\n\tMelissa LockardThe AthleticSF/ATHSchlittlerCeaseMessickRasmussenGray\n\n\n\tJohn RomanoTampa Bay TimesTBSchlittlerCeaseRasmussenMessickGray\n\n\n\tEnrique RojasESPN DeportesTBSchlittlerCeaseRasmussenMessickSmith\n\n\n\tShawn McFarlandThe Dallas Morning NewsTEXSchlittlerMessickCeaseRasmussenGray\n\n\n\tJeff WilsonDLLSTEXSchlittlerMessickCeaseRasmussenGray\n\n\n\tKeegan MathesonMLB.comTORSchlittlerCeaseMessickRasmussenDetmers\n\n\n\tArden ZwellingSportsnet.caTORSchlittlerCeaseMessickRasmussenDetmers"
+   ]
+  },
+  "cy_NL": {
+   "award": "cy",
+   "league": "NL",
+   "url": "https://bbwaa.com/26-nl-cy/",
+   "headline": "Brewers’ Jacob Misiorowski rolls to unanimous selection in NL Cy Young race",
+   "date": "November 11, 2026",
+   "maxPoints": 210,
+   "places": 5,
+   "votes": [
+    {
+     "name": "Jacob Misiorowski",
+     "team": "Brewers",
+     "places": [
+      30,
+      0,
+      0,
+      0,
+      0
+     ],
+     "points": 210
+    },
+    {
+     "name": "Cristopher Sánchez",
+     "team": "Phillies",
+     "places": [
+      0,
+      17,
+      6,
+      6,
+      1
+     ],
+     "points": 99
+    },
+    {
+     "name": "Chris Sale",
+     "team": "Braves",
+     "places": [
+      0,
+      11,
+      16,
+      3,
+      0
+     ],
+     "points": 98
+    },
+    {
+     "name": "Yoshinobu Yamamoto",
+     "team": "Dodgers",
+     "places": [
+      0,
+      2,
+      7,
+      14,
+      6
+     ],
+     "points": 63
+    },
+    {
+     "name": "Jesús Luzardo",
+     "team": "Phillies",
+     "places": [
+      0,
+      0,
+      1,
+      7,
+      17
+     ],
+     "points": 34
+    },
+    {
+     "name": "Mason Miller",
+     "team": "Padres",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      4
+     ],
+     "points": 4
+    },
+    {
+     "name": "Eduardo Rodríguez",
+     "team": "Diamondbacks",
+     "places": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "points": 2
+    }
+   ],
+   "ballots": [
+    {
+     "writer": "Mark Bowman",
+     "outlet": "MLB.com",
+     "chapter": "ATL",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Yamamoto",
+      "Luzardo",
+      "Sánchez"
+     ]
+    },
+    {
+     "writer": "Chad Bishop",
+     "outlet": "Atlanta Journal-Constitution",
+     "chapter": "ATL",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Nick Piecoro",
+     "outlet": "The Arizona Republic",
+     "chapter": "AZ",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Mark Gonzales",
+     "outlet": "At Large",
+     "chapter": "AZ",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Luzardo",
+      "Yamamoto"
+     ]
+    },
+    {
+     "writer": "Meghan Montemurro",
+     "outlet": "The Chicago Tribune",
+     "chapter": "CHI",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Vinnie Duber",
+     "outlet": "Chicago Sun-Times",
+     "chapter": "CHI",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Luzardo",
+      "Yamamoto"
+     ]
+    },
+    {
+     "writer": "Mike Petraglia",
+     "outlet": "CLNSCincy.com",
+     "chapter": "CIN",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Yamamoto",
+      "Sale",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Mark Sheldon",
+     "outlet": "MLB.com",
+     "chapter": "CIN",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Yamamoto",
+      "Sánchez",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Manny Randhawa",
+     "outlet": "MLB.com",
+     "chapter": "COL",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Luzardo",
+      "Yamamoto"
+     ]
+    },
+    {
+     "writer": "Kyle Newman",
+     "outlet": "The Denver Post",
+     "chapter": "COL",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Sánchez",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Dylan Hernandez",
+     "outlet": "The California Post",
+     "chapter": "LA",
+     "picks": [
+      "Misiorowski",
+      "Yamamoto",
+      "Sale",
+      "Sánchez",
+      "Miller"
+     ]
+    },
+    {
+     "writer": "Taro Abe",
+     "outlet": "Chunichi Shimbun",
+     "chapter": "LA",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Yamamoto",
+      "Sánchez",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Yordano Carmona",
+     "outlet": "Pelota Cubana USA",
+     "chapter": "MIA",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Jordan McPherson",
+     "outlet": "Miami Herald",
+     "chapter": "MIA",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Todd Rosiak",
+     "outlet": "Milwaukee Journal Sentinel",
+     "chapter": "MIL",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Luzardo",
+      "Yamamoto"
+     ]
+    },
+    {
+     "writer": "Robert Murray",
+     "outlet": "FanSided",
+     "chapter": "MIL",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Sánchez",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Anthony DiComo",
+     "outlet": "MLB.com",
+     "chapter": "NY",
+     "picks": [
+      "Misiorowski",
+      "Yamamoto",
+      "Sale",
+      "Sánchez",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Tyler Kepner",
+     "outlet": "The Athletic",
+     "chapter": "NY",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Yamamoto",
+      "Sale",
+      "Rodríguez"
+     ]
+    },
+    {
+     "writer": "Jayson Stark",
+     "outlet": "The Athletic",
+     "chapter": "PHI",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Sánchez",
+      "Luzardo",
+      "Yamamoto"
+     ]
+    },
+    {
+     "writer": "Scott Lauber",
+     "outlet": "The Philadelphia Inquirer",
+     "chapter": "PHI",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Sánchez",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Dejan Kovacevic",
+     "outlet": "DK Pittsburgh Sports",
+     "chapter": "PIT",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Yamamoto",
+      "Sánchez",
+      "Rodríguez"
+     ]
+    },
+    {
+     "writer": "Colin Beazley",
+     "outlet": "Pittsburgh Post-Gazette",
+     "chapter": "PIT",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Yamamoto",
+      "Sánchez",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Dennis Lin",
+     "outlet": "The Athletic",
+     "chapter": "SD",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Jeff Sanders",
+     "outlet": "San Diego Union-Tribune",
+     "chapter": "SD",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Luzardo",
+      "Sale",
+      "Yamamoto"
+     ]
+    },
+    {
+     "writer": "Andrew Baggarly",
+     "outlet": "The Athletic",
+     "chapter": "SF",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Justice delos Santos",
+     "outlet": "San Jose Mercury News",
+     "chapter": "SF",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    },
+    {
+     "writer": "Daniel Guerrero",
+     "outlet": "St. Louis Post-Dispatch",
+     "chapter": "STL",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Luzardo",
+      "Miller"
+     ]
+    },
+    {
+     "writer": "Jeff Jones",
+     "outlet": "Belleville News-Democrat",
+     "chapter": "STL",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Sánchez",
+      "Yamamoto",
+      "Miller"
+     ]
+    },
+    {
+     "writer": "Joel Sherman",
+     "outlet": "New York Post",
+     "chapter": "WAS",
+     "picks": [
+      "Misiorowski",
+      "Sale",
+      "Sánchez",
+      "Yamamoto",
+      "Miller"
+     ]
+    },
+    {
+     "writer": "Jake Mintz",
+     "outlet": "Yahoo! Sports",
+     "chapter": "WAS",
+     "picks": [
+      "Misiorowski",
+      "Sánchez",
+      "Sale",
+      "Yamamoto",
+      "Luzardo"
+     ]
+    }
+   ],
+   "notes": [
+    "Milwaukee Brewers’ right-hander Jacob Misiorowski swept the voting for the National League Cy Young Award.",
+    "Misiorowski is the second Brewers pitcher to win the Cy Young in the National League, along with Corbin Burnes, the 2021 winner. The only other Cy Young Award winners for the Brewers, Rollie Fingers in 1981 and Pete Vuckovich in 1982, did so in the American League. The Brewers moved to the NL in 1998.",
+    "Misiorowski’s unanimous election is the 17th for an NL pitcher and the second season in a row following the Pirates’ Paul Skenes last year. The list includes Sandy Koufax three times (1963, 1965-66), Greg Maddux twice (1994-95) and once each by Sandy Alcantara (2022), Clayton Kershaw (2014), Roy Halladay (2010), Jake Peavy (2007), Randy Johnson (2002), Orel Hershiser (1988), Dwight Gooden (1985), Rick Sutcliffe (1984), Steve Carlton (1972) and Bob Gibson (1968). There have been 13 unanimous winners in the AL, including the Yankees’ Cam Schlittler this year.",
+    "This is only the third time the Cy Young winners in both leagues were unanimous. The other years were 2022 (Justin Verlander in the AL and Sandy Alcantara in the NL) and 1968 (Denny McLain in the AL and Bob Gibson in the NL).",
+    "Cristopher Sanchez was the runner-up in the balloting for the second consecutive year. He is the fifth pitcher to place second in Cy Young Award voting in back-to-back years. The others are Brandon Webb in 2007 and 2008 and Curt Schilling in 2001 and 2002 in the NL and Dan Quisenberry in 1983 and 1984 in the AL. Warren Spahn was runner-up in 1960 and 1961 when only one award was presented.",
+    "Misiorowski, Sanchez and third-place Chris Sale were listed on all ballots",
+    "Ballots were cast prior to postseason play. They are tabulated on a system that rewards seven points for first place, four points for second place, three points for third place, two votes for fourth place and one point for fifth place.",
+    "2026 NL Cy Young Award\n\n\n\n\n\t  1st2nd3rd4th5thPoints\n\n\n\n\n\tJacob Misiorowski, Brewers30210\n\n\n\tCristopher Sánchez, Phillies1766199\n\n\n\tChris Sale, Braves1116398\n\n\n\tYoshinobu Yamamoto, Dodgers2714663\n\n\n\tJesús Luzardo, Phillies171734\n\n\n\tMason Miller, Padres44\n\n\n\tEduardo Rodríguez, Diamondbacks22",
+    "Below is a breakdown of the 30 individual ballots, submitted by two writers representing each city in the National League. For more information on the voting, see our Voting FAQ.\n\n\n\n\tNameAffiliation Chapter1st2nd3rd4th5th\n\n\n\n\n\tMark BowmanMLB.comATLMisiorowskiSaleYamamotoLuzardoSánchez\n\n\n\tChad BishopAtlanta Journal-ConstitutionATLMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tNick PiecoroThe Arizona RepublicAZMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tMark GonzalesAt LargeAZMisiorowskiSánchezSaleLuzardoYamamoto\n\n\n\tMeghan MontemurroThe Chicago TribuneCHIMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tVinnie DuberChicago Sun-TimesCHIMisiorowskiSánchezSaleLuzardoYamamoto\n\n\n\tMike PetragliaCLNSCincy.comCINMisiorowskiSánchezYamamotoSaleLuzardo\n\n\n\tMark SheldonMLB.comCINMisiorowskiSaleYamamotoSánchezLuzardo\n\n\n\tManny RandhawaMLB.comCOLMisiorowskiSánchezSaleLuzardoYamamoto\n\n\n\tKyle NewmanThe Denver PostCOLMisiorowskiSaleSánchezYamamotoLuzardo\n\n\n\tDylan HernandezThe California PostLAMisiorowskiYamamotoSaleSánchezMiller\n\n\n\tTaro Abe Chunichi Shimbun LAMisiorowskiSaleYamamotoSánchezLuzardo\n\n\n\tYordano CarmonaPelota Cubana USAMIAMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tJordan McPhersonMiami HeraldMIAMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tTodd RosiakMilwaukee Journal SentinelMILMisiorowskiSánchezSaleLuzardoYamamoto\n\n\n\tRobert MurrayFanSidedMILMisiorowskiSaleSánchezYamamotoLuzardo\n\n\n\tAnthony DiComoMLB.comNYMisiorowskiYamamotoSaleSánchezLuzardo\n\n\n\tTyler KepnerThe AthleticNYMisiorowskiSánchezYamamotoSaleRodríguez\n\n\n\tJayson StarkThe AthleticPHIMisiorowskiSaleSánchezLuzardoYamamoto\n\n\n\tScott LauberThe Philadelphia InquirerPHIMisiorowskiSaleSánchezYamamotoLuzardo\n\n\n\tDejan KovacevicDK Pittsburgh SportsPITMisiorowskiSaleYamamotoSánchezRodríguez\n\n\n\tColin BeazleyPittsburgh Post-GazettePITMisiorowskiSaleYamamotoSánchezLuzardo\n\n\n\tDennis LinThe AthleticSDMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tJeff SandersSan Diego Union-TribuneSDMisiorowskiSánchezLuzardoSaleYamamoto\n\n\n\tAndrew BaggarlyThe AthleticSFMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tJustice delos SantosSan Jose Mercury NewsSFMisiorowskiSánchezSaleYamamotoLuzardo\n\n\n\tDaniel GuerreroSt. Louis Post-DispatchSTLMisiorowskiSánchezSaleLuzardoMiller\n\n\n\tJeff JonesBelleville News-DemocratSTLMisiorowskiSaleSánchezYamamotoMiller\n\n\n\tJoel ShermanNew York PostWASMisiorowskiSaleSánchezYamamotoMiller\n\n\n\tJake MintzYahoo! SportsWASMisiorowskiSánchezSaleYamamotoLuzardo"
+   ]
+  }
+ }
+}

@@ -316,3 +316,8 @@ button.chip[aria-pressed='false'] { opacity: 0.45; }
 .awsw { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 14px; }
 .awsw-l { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 800; color: var(--muted); }
 .awsw .tabs button { padding: 6px 14px; }
+
+ul.plain { margin: 8px 0 0; padding-left: 1.1em; color: var(--ink-2); }
+ul.plain li { margin: 0 0 8px; }
+.result-banner { display: flex; gap: 14px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 14px 18px; margin-bottom: 18px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--s1) 45%, var(--border)); background: color-mix(in srgb, var(--s1) 12%, var(--surface)); }
+.result-banner b { font-size: 1.02rem; }

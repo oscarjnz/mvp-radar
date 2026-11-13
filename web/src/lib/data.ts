@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import type { CandidatesData, HistoryData, PlayerDetail } from './types'
+import type { CandidatesData, HistoryData, PlayerDetail, ResultsData } from './types'
 import { AWARDS, useAward, type AwardId } from './award'
 
 const cache = new Map<string, Promise<any>>()
@@ -72,3 +72,5 @@ export interface Profile {
 
 export const useCompare = (award?: AwardId) => useAsync<Record<string, any>>(useFile('compare', award))
 export const useProfiles = () => useAsync<Record<string, Profile>>('/data/profiles.json')
+
+export const useResults = () => useAsync<ResultsData>('/data/results_2026.json')

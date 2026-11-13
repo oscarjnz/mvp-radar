@@ -10,12 +10,14 @@ import Snubs from './pages/Snubs'
 import Method from './pages/Method'
 import Glossary from './pages/Glossary'
 import Leaders from './pages/Leaders'
+import Results from './pages/Results'
 import { GlossaryProvider } from './components/Term'
 import { AWARDS, AwardProvider, useAward } from './lib/award'
 import ErrorBoundary from './components/ErrorBoundary'
 
 const titles = (name: string): Record<string, string> => ({
   '/': 'MVP Radar',
+  '/resultados': 'Resultados oficiales 2026 · MVP Radar',
   '/carrera': `Carrera al ${name} · MVP Radar`,
   '/historial': `Últimos 10 ${name} · MVP Radar`,
   '/que-premian': 'Qué premian los votantes · MVP Radar',
@@ -48,6 +50,7 @@ function Header() {
           MVP Radar
         </NavLink>
         <nav className="nav" aria-label="Principal">
+          <NavLink to="/resultados">Resultados</NavLink>
           <NavLink to="/carrera">{AWARDS[award].race}</NavLink>
           <NavLink to="/historial">Historial</NavLink>
           <NavLink to="/que-premian">Qué premian</NavLink>
@@ -69,6 +72,7 @@ function Pages() {
     <ErrorBoundary resetKey={`${pathname}|${award}`}>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/resultados" element={<Results />} />
         <Route path="/carrera" element={<Race />} />
         <Route path="/jugador/:id" element={<Player />} />
         <Route path="/historial" element={<History />} />
