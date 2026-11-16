@@ -1,0 +1,128 @@
+{
+  "mvp": {
+    "contests": 20,
+    "modelHits": 13,
+    "warLeaderHits": 12,
+    "meanWinnerRank": 1.75,
+    "brier": 0.43571,
+    "baselineBrier": 0.60592,
+    "calibration": [
+      {
+        "lo": 0.1,
+        "hi": 0.3,
+        "n": 26,
+        "predicted": 0.1681,
+        "observed": 0.1923
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.5,
+        "n": 8,
+        "predicted": 0.3726,
+        "observed": 0.375
+      },
+      {
+        "lo": 0.5,
+        "hi": 1.0,
+        "n": 12,
+        "predicted": 0.7221,
+        "observed": 0.9167
+      }
+    ],
+    "gate": {
+      "hits": true,
+      "brier": true,
+      "calibration": false,
+      "passed": false
+    },
+    "publishPercent": false,
+    "midseasonValidated": false,
+    "sigma": 0.15469,
+    "coefs": [
+      {
+        "label": "Constante",
+        "value": -0.01868
+      },
+      {
+        "label": "WAR (en desviaciones estandar de la boleta)",
+        "value": 0.16867
+      },
+      {
+        "label": "Equipo en playoffs",
+        "value": 0.08984
+      },
+      {
+        "label": "Jonrones (por cada 10)",
+        "value": 0.06336
+      },
+      {
+        "label": "Lanzador",
+        "value": -0.02199
+      }
+    ],
+    "generatedAt": "2026-11-16T17:10:42Z"
+  },
+  "cy": {
+    "contests": 20,
+    "modelHits": 15,
+    "warLeaderHits": 13,
+    "meanWinnerRank": 1.5,
+    "brier": 0.44564,
+    "baselineBrier": 0.54416,
+    "calibration": [
+      {
+        "lo": 0.1,
+        "hi": 0.3,
+        "n": 22,
+        "predicted": 0.1742,
+        "observed": 0.0909
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.5,
+        "n": 15,
+        "predicted": 0.3939,
+        "observed": 0.5333
+      },
+      {
+        "lo": 0.5,
+        "hi": 1.0,
+        "n": 10,
+        "predicted": 0.749,
+        "observed": 0.8
+      }
+    ],
+    "gate": {
+      "hits": true,
+      "brier": true,
+      "calibration": true,
+      "passed": true
+    },
+    "publishPercent": true,
+    "midseasonValidated": false,
+    "sigma": 0.18896,
+    "coefs": [
+      {
+        "label": "Constante",
+        "value": -0.04862
+      },
+      {
+        "label": "WAR (en desviaciones estandar de la boleta)",
+        "value": 0.16782
+      },
+      {
+        "label": "Efectividad (en desviaciones estandar, mejor es positivo)",
+        "value": 0.09754
+      },
+      {
+        "label": "Victorias (por cada 5)",
+        "value": 0.10215
+      },
+      {
+        "label": "Equipo en playoffs",
+        "value": 0.0161
+      }
+    ],
+    "generatedAt": "2026-11-16T17:10:42Z"
+  }
+}
