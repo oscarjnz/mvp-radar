@@ -17,6 +17,7 @@ MLB = "https://statsapi.mlb.com/api/v1"
 UA = {"User-Agent": "Mozilla/5.0 (baseball-lab personal research)"}
 YEARS = list(range(2016, 2026))
 OUT = os.path.join(ROOT, "web", "public", "data", "history.json")
+ROWS_OUT = os.path.join(ROOT, "data", "history_rows_mvp.json")
 
 # BBRef -> abreviatura de la MLB Stats API
 TEAM_MAP = {"KCR": "KC", "TBR": "TB", "SDP": "SD", "SFG": "SF", "CHW": "CWS", "WSN": "WSH", "ARI": "AZ", "OAK": "ATH"}
@@ -88,6 +89,40 @@ def mlb_id(name):
     cache[name] = pid
     json.dump(cache, open(path, "w", encoding="utf-8"), ensure_ascii=False)
     return pid
+
+
+def cached_mlb_id(name):
+    """Id de MLB solo desde la cache local (sin red); None si el nombre no esta cacheado."""
+    path = os.path.join(RAW, "mlb_ids.json")
+    if not os.path.exists(path):
+        return None
+    return json.load(open(path, encoding="utf-8")).get(name)
+
+
+def history_row(year, lg, b):
+    """Fila plana de un votado para el modelo de probabilidad (scripts/radar). Las victorias de 2020 se escalan a 162 juegos."""
+    pit = b["pit"] or {}
+    try:
+        era = float(pit.get("era")) if pit else None
+    except (TypeError, ValueError):
+        era = None
+    wins = None
+    if pit and pit.get("w") is not None:
+        wins = pit["w"] * (162.0 / 60.0 if year == 2020 else 1.0)
+    return {
+        "year": year, "lg": lg, "share": b["share"] / 100.0, "war": b["war"],
+        "playoffs": 1.0 if b["playoffs"] else 0.0, "hr": (b["bat"] or {}).get("hr") or 0.0,
+        "role": b["role"], "era": era, "wins": wins, "id": cached_mlb_id(b["name"]), "name": b["name"],
+    }
+
+
+def dump_history_rows(path, flat, keep):
+    """Escribe los votados de la poblacion de la regresion (mismo filtro que el ajuste) en data/history_rows_*.json."""
+    rows = [history_row(y, lg, b) for y, lg, b, _w in flat if keep(b)]
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(rows, fh, ensure_ascii=False, indent=0)
+    print("filas del modelo", len(rows), "->", path)
+    return rows
 
 
 def clean_name(n):
@@ -310,6 +345,7 @@ def main():
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False)
     print("escrito", OUT, os.path.getsize(OUT) // 1024, "KB")
+    dump_history_rows(ROWS_OUT, flat, lambda b: b["share"] is not None and b["playoffs"] is not None and b["w"] is not None)
     print("resumen:", json.dumps(out["summary"], ensure_ascii=False)[:1500])
     print("snubs:", len(snubs), [(s["year"], s["lg"], s["name"], s["warGap"], s["voteRank"]) for s in snubs[:12]])
 

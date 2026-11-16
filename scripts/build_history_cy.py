@@ -10,10 +10,11 @@ import os
 
 import numpy as np
 
-from build_history import (RAW, ROOT, YEARS, mlb_id, playoff_teams, row_to_ballot, standings)
+from build_history import (RAW, ROOT, YEARS, dump_history_rows, mlb_id, playoff_teams, row_to_ballot, standings)
 from ingest_bbref_awards import CYA_OUT
 
 OUT = os.path.join(ROOT, "web", "public", "data", "history_cy.json")
+ROWS_OUT = os.path.join(ROOT, "data", "history_rows_cy.json")
 VERSION = "cy-1"
 
 
@@ -198,6 +199,7 @@ def main():
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False)
     print("escrito", OUT, os.path.getsize(OUT) // 1024, "KB")
+    dump_history_rows(ROWS_OUT, flat, lambda b: b["share"] is not None and b["playoffs"] is not None and b["w"] is not None and era_of(b) is not None)
     print(json.dumps(out["summary"], ensure_ascii=False)[:2200])
     print("snubs", len(snubs), [(s["year"], s["lg"], s["name"], s["warGap"], s["voteRank"]) for s in snubs[:14]])
 
