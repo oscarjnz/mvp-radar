@@ -97,7 +97,9 @@ def main():
     url, code, payload = get("standings", {"leagueId": "103,104", "season": SEASON, "date": EARLY})
     url2, code2, payload2 = get("standings", {"leagueId": "103,104", "season": SEASON, "date": LATE})
     standings_ok = False
-    if code == 200 and code2 == 200 and payload and payload2:
+    if code != 200 or code2 != 200 or not payload or not payload2:
+        print(f"  FALLO de la llamada: http={code}/{code2} (no es un dato, es un error)")
+    else:
         def snap(p):
             return {
                 t["team"]["id"]: (t.get("wins"), t.get("losses"))
@@ -105,12 +107,17 @@ def main():
                 for t in rec.get("teamRecords", [])
             }
         a, b = snap(payload), snap(payload2)
-        # lo que cuenta: que cambie con la fecha y que a 2025-06-01 no sean 162 juegos
-        gp = [(w or 0) + (l or 0) for w, l in a.values()]
-        standings_ok = bool(a) and a != b and max(gp or [0]) < 100
-        print(f"  teams={len(a)} juegos a {EARLY}: min={min(gp)} max={max(gp)}; cambia con la fecha: {a != b}")
-    else:
-        print(f"  http={code}/{code2}")
+        if not a or not b:
+            print("  SIN DATOS: la llamada respondio 200 pero sin equipos")
+        else:
+            gp = [(w or 0) + (l or 0) for w, l in a.values()]
+            changes = a != b
+            print(f"  teams={len(a)} juegos a {EARLY}: min={min(gp)} max={max(gp)}; cambia con la fecha: {changes}")
+            if not changes:
+                print("  IGNORA LA FECHA: devolvio datos, pero iguales en las dos fechas")
+            elif max(gp) >= 100:
+                print("  IGNORA LA FECHA: a mitad de temporada ya muestra mas de 100 juegos")
+            standings_ok = changes and max(gp) < 100
 
     print("== seasons endpoint ==")
     url, code, payload = get("seasons/2026", {"sportId": 1})
