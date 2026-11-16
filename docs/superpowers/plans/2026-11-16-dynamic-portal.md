@@ -1,5 +1,7 @@
 # MVP Radar dinámico: plan de implementación
 
+> **Modo de ejecución elegido por el dueño (2026-11-16):** híbrido. Tareas 1, 2, 3, 4, 5 y 8 con subagente (implementador y revisor por tarea); tareas 6, 7, 9, 10, 11, 12 y 13 en modo nativo. Sin delta diario ("+2.4 puntos") hasta cerrar la Tarea 13. Orden de ejecución por dependencias: 1, 2, 3, 3b si aplica, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Reemplazar la portada por un tablero de liderazgo (MVP y Cy Young, AL y NL) con probabilidad de ganar y línea "por qué", alimentado por un pipeline que se actualiza solo en GitHub Actions y guarda una foto diaria de la carrera.
@@ -44,7 +46,7 @@
 **Interfaces:**
 - Produces: la nota fija cuatro hechos que usan Task 3b y Task 13: `sabermetricsDateRange: yes|no`, `standingsByDate: yes|no`, `seasonsEndpoint: yes|no` (`/api/v1/seasons/{year}?sportId=1` con `regularSeasonStartDate`, `regularSeasonEndDate`) y el formato de la columna `WAR` en las tablas de BBRef.
 
-- [ ] **Step 1: Escribir `probe_war_by_date.py`** que pida a `statsapi.mlb.com/api/v1/stats` el grupo `sabermetrics` (hitting y pitching) de 2025 con `startDate=2025-03-01&endDate=2025-06-01` y con `endDate=2025-09-28`, y compare el WAR de un mismo jugador (el id de Aaron Judge, 592450). También `standings?leagueId=103,104&season=2025&date=2025-06-01` y `seasons/2026?sportId=1`. Imprime sí o no por cada uno.
+- [ ] **Step 1: Escribir `probe_war_by_date.py`** que pida a `statsapi.mlb.com/api/v1/stats` el grupo `sabermetrics` (hitting y pitching) de 2025 con `startDate=2025-03-01&endDate=2025-06-01` y con `endDate=2025-09-28`, y compare el WAR de un mismo jugador (el id de Aaron Judge, 592450). También `standings?leagueId=103,104&season=2025&date=2025-06-01` y `seasons/2026?sportId=1`. Imprime sí o no por cada uno. La prueba de `sabermetricsDateRange` es estricta: es `yes` solo si el WAR con `endDate=2025-06-01` es mayor que 0 y estrictamente menor que el WAR con `endDate=2025-09-28` para el mismo jugador; si la respuesta viene vacía, ignora el filtro (mismo valor en ambas fechas) o da un error, es `no`. Probar también `stats=byDateRange` con `group=sabermetrics` y anotar cuál de las dos formas funciona.
 - [ ] **Step 2: Correrlo** (`python scripts/probe_war_by_date.py`). Resultado esperado: un renglón por hecho con yes o no; si la API rechaza `startDate` en `sabermetrics` o devuelve el WAR de toda la temporada en ambas fechas, es `no`.
 - [ ] **Step 3: Escribir la nota** con los cuatro hechos, el comando y la salida resumida. Si `sabermetricsDateRange` es `no`, anotar que Task 3b se omite y que los porcentajes de temporada quedan con la etiqueta de "sin validar".
 - [ ] **Step 4: Commit** `git add scripts/probe_war_by_date.py docs/superpowers/notes/war-by-date.md && git commit -m "docs: record whether MLB API exposes WAR and standings by date"`.
