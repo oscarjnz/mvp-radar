@@ -84,13 +84,14 @@ def parse_bbref_value_batting_md():
     for line in d["markdown"].split("\n"):
         if not line.startswith("|") or "Rk" in line:
             continue
+        link = re.search(r"\(([^)]*/players/\w/[^)]*)\)", line)
         line = re.sub(r"\]\([^)]*\)", "", line).replace("[", "")
         cells = [c.strip().replace("\\", "").replace("*", "").replace("_", "") for c in line.strip().strip("|").split("|")]
         if len(cells) < 20 or not cells[0].isdigit():
             continue
         # Rk Player Age Team Lg PA Rbat Rbaser Rdp Rfield Rpos RAA WAA Rrep RAR WAR ... oWAR dWAR
         rows.append({
-            "name": cells[1].replace("#", ""),
+            "name": cells[1].replace("#", ""), "href": link.group(1) if link else None,
             "age": cells[2], "team": cells[3], "lg": cells[4], "pa": fnum(cells[5]),
             "rbat": fnum(cells[6]), "rbaser": fnum(cells[7]), "rfield": fnum(cells[9]),
             "rpos": fnum(cells[10]), "war": fnum(cells[15]), "owar": fnum(cells[18]), "dwar": fnum(cells[19]),

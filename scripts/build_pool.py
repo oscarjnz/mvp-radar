@@ -4,15 +4,21 @@
 import json
 import os
 
-from common import (ROOT, RAW, csv_rows, fnum, jload, load_standings, load_teams, norm,
+from common import (ROOT, RAW, csv_rows, fnum, jload, load_standings, load_teams,
                     parse_bbref_value_batting_md)
 import ingest_bbref_2026 as bb
+from bbref_match import SeasonIndex
 
 OUT = os.path.join(ROOT, "data", "pool_2026.json")
 
 
 def by_id(splits):
     return {s["player"]["id"]: s for s in splits}
+
+
+def bbref_index(html, table_id):
+    rows = [r for r in bb.grab(html, table_id) if r.get("name_display") not in (None, "Player")]
+    return SeasonIndex(rows, "name_display", "team_name_abbr", "name_display_href")
 
 
 def main():
@@ -25,21 +31,11 @@ def main():
     p_sab = by_id(jload("mlb_pitching_sabermetrics.json")["stats"][0]["splits"])
 
     # Baseball Reference
-    bwar_h = {}
-    for r in parse_bbref_value_batting_md():
-        bwar_h[(norm(r["name"]), r["lg"])] = r
+    bwar_h = SeasonIndex(parse_bbref_value_batting_md(), "name", "team", "href")
     html = open(os.path.join(RAW, "bbref_2026_value_pitching.html"), encoding="utf-8").read()
-    bwar_p = {}
-    for r in bb.grab(html, "players_value_pitching"):
-        if r.get("name_display") in (None, "Player"):
-            continue
-        bwar_p[(norm(r["name_display"]), r.get("comp_name_abbr"))] = r
+    bwar_p = bbref_index(html, "players_value_pitching")
     html = open(os.path.join(RAW, "bbref_2026_advanced_batting.html"), encoding="utf-8").read()
-    adv = {}
-    for r in bb.grab(html, "players_advanced_batting"):
-        if r.get("name_display") in (None, "Player"):
-            continue
-        adv[(norm(r["name_display"]), r.get("comp_name_abbr"))] = r
+    adv = bbref_index(html, "players_advanced_batting")
 
     # Savant
     pct_b = {int(r["player_id"]): r for r in csv_rows("savant_pct_batter.csv")}
@@ -60,8 +56,8 @@ def main():
         if pa < 200:
             continue
         name = s["player"]["fullName"]
-        bw = bwar_h.get((norm(name), lg)) or {}
-        ad = adv.get((norm(name), lg)) or {}
+        bw = bwar_h.find(name, teams[tid]["abbr"]) or {}
+        ad = adv.find(name, teams[tid]["abbr"]) or {}
         pool[lg]["hitters"].append({
             "id": pid, "name": name, "team": teams[tid]["abbr"], "teamId": tid, "lg": lg,
             "pos": s.get("position", {}).get("abbreviation"),
@@ -90,7 +86,7 @@ def main():
         if ip < 60:
             continue
         name = s["player"]["fullName"]
-        bw = bwar_p.get((norm(name), lg)) or {}
+        bw = bwar_p.find(name, teams[tid]["abbr"]) or {}
         pool[lg]["pitchers"].append({
             "id": pid, "name": name, "team": teams[tid]["abbr"], "teamId": tid, "lg": lg,
             "g": season.get("gamesPlayed"), "gs": season.get("gamesStarted"), "ip": ip,
@@ -105,6 +101,8 @@ def main():
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(pool, fh, ensure_ascii=False)
     print("escrito", OUT)
+    missing = [f"{r['name']} ({r['team']})" for lg in pool.values() for rows in lg.values() for r in rows if r["bwar"] is None]
+    print("sin bWAR de temporada completa:", len(missing), missing)
     # Resumen de los lideres para decidir el top 5
     def show(lg, kind, key, n):
         rows = sorted(pool[lg][kind], key=lambda r: -(r[key] if r[key] is not None else -99))[:n]
